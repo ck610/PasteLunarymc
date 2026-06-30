@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Config Share - Condividi facilmente</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>📋 Config Share</h1>
+    <p class="subtitle">Scrivi il tuo config e genera un link condivisibile</p>
+
+    <input type="text" id="title" placeholder="Nome del config (opzionale)" class="title-input">
+
+    <textarea id="config" placeholder="Incolla qui il tuo configurazione..."></textarea>
+
+    <div class="buttons">
+      <button onclick="saveConfig()">💾 Salva e genera link</button>
+      <button onclick="newConfig()">Nuovo config</button>
+    </div>
+
+    <div id="shareUrl" class="url-box">
+      <strong>🔗 Link da condividere:</strong><br>
+      <span id="urlText"></span>
+      <button onclick="copyUrl()" class="copy-btn">Copia link</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
